@@ -45,3 +45,5 @@ SOFTWARE.
 [MQTT.js](https://github.com/mqttjs/MQTT.js) (`mqtt`, MIT) is installed from
 npm as a dependency, with its own licence in `node_modules/mqtt/LICENSE.md`;
 none of its code is copied here.
+
+LG Horizon and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by LG, Liberty Global or the operators.

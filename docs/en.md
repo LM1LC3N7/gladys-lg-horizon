@@ -125,3 +125,5 @@ the end of a program and every 15 minutes.
 
 JavaScript port of [lghorizon](https://github.com/Sholofly/lghorizon-python)
 (MIT), the library of the Home Assistant integration.
+
+LG Horizon and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by LG, Liberty Global or the operators.

@@ -134,3 +134,5 @@ programme et toutes les 15 minutes.
 
 Port en JavaScript de [lghorizon](https://github.com/Sholofly/lghorizon-python)
 (MIT), la bibliothèque de l'intégration Home Assistant.
+
+LG Horizon et son logo sont des marques de leur titulaire. Cette intégration est non officielle, sans lien avec LG, Liberty Global ni les opérateurs, ni approuvée par eux.

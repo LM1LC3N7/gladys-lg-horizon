@@ -93,6 +93,4 @@ the multi-arch image to GHCR and publishes the GitHub Release. The
 ## License
 
 Apache-2.0 (see [LICENSE](LICENSE)); the logic ported from lghorizon (MIT) is
-listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). LG Horizon is a
-trademark of its owners; this project is not affiliated with LG, Liberty Global
-or the operators.
+listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). LG Horizon and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by LG, Liberty Global or the operators.

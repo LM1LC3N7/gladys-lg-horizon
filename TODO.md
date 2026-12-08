@@ -174,3 +174,4 @@ id>` is assumed, `<hh>/#` catches the others);
 - A failed lookup is not asked again for 10 min; lookups run one at a time per
   box, only for the latest UI status (older ones waiting are skipped).
 - The live link removes only the listeners it added to an MQTT client.
+- 2026-12-08 — Logo: not found; https://www.libertyglobal.com only shows the Liberty Global group logo (not the Horizon service), and its legal notices (https://www.libertyglobal.com/legal-notices/) reserve all Marks and logos; holder of LG Horizon not readable on any site: "their respective owner".
